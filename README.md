@@ -29,6 +29,22 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
+## Email Notifications
+
+The application includes email notification capabilities for challenge assignments. By default, it uses Ethereal Email for testing in development. When a challenge is assigned, a test email is generated and a link is provided in the console to view it.
+
+To configure real email sending, update the following environment variables in `.env.local`:
+
+```
+# Email configuration
+EMAIL_FROM="MongoDB Challenge <challenges@example.com>"
+SMTP_HOST="your-smtp-host"
+SMTP_PORT="587"
+SMTP_SECURE="false" # or "true" for SSL
+SMTP_USER="your-username"
+SMTP_PASSWORD="your-password"
+```
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
